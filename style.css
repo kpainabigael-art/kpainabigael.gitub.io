@@ -1,0 +1,143 @@
+body {
+  margin: 0;
+  font-family: 'Rubik', sans-serif;
+  background: #fefefe;
+  color: #333;
+}
+
+nav {
+  background: #ff5e78;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+nav h1 {
+  margin: 0;
+  font-size: 1.5em;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.menu a:hover {
+  color: #ffdfe4;
+}
+
+.hero {
+  background: linear-gradient(135deg, #ffe0e6, #ffd4e1);
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h2 {
+  font-size: 2.5em;
+  color: #ff3264;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2em;
+  color: #444;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  background: #ff5e78;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+  background: #ff8aa0;
+  transform: scale(1.05);
+}
+
+.intro {
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+}
+
+.intro h2{
+  font-size: 2em;
+  color: #ff5e78;
+}
+.intro h3 {
+  font-size: 1.8em;
+  color: #ff3264;
+}
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.grid-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.grid div {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: center;
+}
+
+.grid img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.grid p {
+  padding: 15px;
+  font-weight: bold;
+  color: #ff5e78;
+  margin: 0;
+}
+
+.grid div:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+footer {
+  background: #222;
+  color: #ccc;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9em;
+}
